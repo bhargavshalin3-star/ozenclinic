@@ -27,7 +27,7 @@ A single-page website that also installs as an app on phones (Add to Home Screen
 | Conditions list | `index.html` — the `conds` list in the script |
 | Doctor photo | replace `dr-bhargav.jpg` (keep the same name) |
 
-After any change, open `sw.js` and change `ozen-v7` to `ozen-v8` (and so on) so phones load the new version.
+After any change, open `sw.js` and change `ozen-v8` to `ozen-v9` (and so on) so phones load the new version.
 
 ## Own domain (optional)
 
